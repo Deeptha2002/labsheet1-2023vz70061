@@ -7,3 +7,14 @@ def add(a,b):
 def multiply(a,b):
 	return a*b
 >>>>>>> feature-multiply
+
+<<<<<<< HEAD
+
+def subtract(a,b):
+	return a-b
+=======
+def divide(a,b):
+	if b == 0;
+		return None
+	return a/b
+>>>>>>> e18228e (Adding divide functionality)
